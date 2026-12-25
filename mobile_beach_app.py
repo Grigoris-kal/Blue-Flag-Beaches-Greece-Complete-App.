@@ -346,7 +346,6 @@ def create_mobile_map(df, weather_cache, depth_data):
             pitch=0
         ),
         layers=[layer],
-        views=[pdk.View(type="MapView", controller=True)],
         tooltip={
             "html": "<b>{name}</b><br/><i>{municipality}</i><br/><div style='white-space: pre-line;'>{tooltip}</div>",
             "style": {
