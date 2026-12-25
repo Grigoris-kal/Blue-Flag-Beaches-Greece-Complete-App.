@@ -513,6 +513,7 @@ def main():
             margin-left: -30% !important;
             position: relative !important;
             margin-top: -3rem !important;
+            pointer-events: auto !important;
         }
         
         .stDeckGlJsonChart > div {
