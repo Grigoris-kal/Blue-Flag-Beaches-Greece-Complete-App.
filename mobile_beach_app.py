@@ -508,14 +508,7 @@ def main():
             padding-bottom: 4rem !important;
         }
         
-        .stDeckGlJsonChart {
-            width: 160% !important;
-            margin-left: -30% !important;
-            position: relative !important;
-            margin-top: -3rem !important;
-            pointer-events: auto !important;
-        }
-        
+       
         .stDeckGlJsonChart > div {
             height: 92vh !important;
             width: 100% !important;
