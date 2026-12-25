@@ -1,6 +1,6 @@
 # Core dependencies
 requests>=2.31.0
-pydeck==<exact_pydeck_version>
+pydeck==0.9.4
 pandas>=2.0.0
 python-dotenv>=1.0.0
 numpy>=1.24.0
