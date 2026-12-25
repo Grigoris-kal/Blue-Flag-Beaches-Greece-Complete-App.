@@ -498,43 +498,6 @@ def main():
         background-color: #0077c8 !important;
     }
     
-    /* Desktop styling for wider map */
-    @media (min-width: 768px) {
-        .main .block-container {
-            max-width: none !important;
-            padding-left: 1rem !important;
-            padding-right: 1rem !important;
-            padding-top: 1rem !important;
-            padding-bottom: 4rem !important;
-        }
-        
-       .stDeckGlJsonChart {                               
-            width: 160% !important;
-            margin-left: -30% !important;
-            position: relative !important;
-            margin-top: -3rem !important;
-            pointer-events: auto !important;
-        }
-
-        .stDeckGlJsonChart > div {
-            height: 92vh !important;
-            width: 100% !important;
-            margin-bottom: 0rem !important;
-        }
-        
-        .search-container {
-            width: 160% !important;
-            margin-left: -30% !important;
-            margin-top: 1rem !important;
-            margin-bottom: 2rem !important;
-            position: relative !important;
-            z-index: 10 !important;
-        }
-        .deck-tooltip {
-            transform: translate(100px, 70px) !important;
-        }
-        
-    }
     /* --- ADD THIS NEW MOBILE BLOCK RIGHT BELOW IT --- */
     @media (max-width: 767px) {
         .deck-tooltip {
