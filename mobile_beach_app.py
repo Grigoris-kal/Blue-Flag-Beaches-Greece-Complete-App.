@@ -552,7 +552,7 @@ def main():
 
     # Display results
     if not df.empty:
-        st.pydeck_chart(create_mobile_map(df, weather_cache, depth_data), use_container_width=True)
+        st.pydeck_chart(create_mobile_map(df, weather_cache, depth_data), width="stretch")
         
         
     else:
