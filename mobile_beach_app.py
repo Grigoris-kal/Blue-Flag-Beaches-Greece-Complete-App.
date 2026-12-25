@@ -498,6 +498,17 @@ def main():
         background-color: #0077c8 !important;
     }
     
+    /* --- Desktop map size only (no offsets) --- */
+    @media (min-width: 768px) {
+        .stDeckGlJsonChart {
+            width: 100% !important;
+        }
+        .stDeckGlJsonChart > div {
+            height: 92vh !important;
+            width: 100% !important;
+        }
+    }
+    
     /* --- ADD THIS NEW MOBILE BLOCK RIGHT BELOW IT --- */
     @media (max-width: 767px) {
         .deck-tooltip {
