@@ -510,7 +510,7 @@ def main():
         
         .stDeckGlJsonChart {
             width: 160% !important;
-            margin-left: 0 !important;
+            margin-left: -30% !important;
             position: relative !important;
             margin-top: -3rem !important;
         }
