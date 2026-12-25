@@ -415,7 +415,7 @@ def main():
                 border-radius: 12px;
             }}
         }}
-        }}
+
         </style>
         <div class="beach-header">
             <h1>
