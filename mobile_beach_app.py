@@ -334,7 +334,7 @@ def create_mobile_map(df, weather_cache, depth_data):
         get_position=['lon', 'lat'],
         get_icon='icon',
         get_size=25,
-        pickable=False
+        pickable=True
     )
     
     return pdk.Deck(
